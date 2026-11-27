@@ -2,28 +2,50 @@
 VELOOP Dashboard Preview
 
 # VELOOP_Task01/
-├── README.md                          ← project overview, data-authenticity notice, index of all deliverables
-├── 00_Source_Data/                    ← the two supplied Excel files (labelled SIMULATED)
+├── README.md    
+
+├── 00_Source_Data/  
+
 ├── 01_Executive_Summary.pdf
+
 ├── 02_Product_Data_Audit.pdf
+
 ├── 03_Data_Coverage_Matrix.xlsx
+
 ├── 04_User_Analytics_Spec.xlsx
+
 ├── 05_Earning_Reward_Analytics.pdf
+
 ├── 06_Wallet_Withdrawal_Analytics.pdf
+
 ├── 07_Referral_Engagement_Analytics.pdf
+
 ├── 08_Event_Tracking_Plan.xlsx
+
 ├── 09_Data_Dictionary.xlsx
-├── 10_Logical_Data_Model/             ← ER diagram (png) + explanation
+
+├── 10_Logical_Data_Model/     
+← ER diagram (png) + explanation
 ├── 11_KPI_Catalogue.xlsx
-├── 12_Data_Profiling/                 ← workbook + findings + Python notebook
-├── 13_Data_Quality_Audit/             ← workbook + report
+
+├── 12_Data_Profiling/           
+← workbook + findings + Python notebook
+├── 13_Data_Quality_Audit/       
+← workbook + report
 ├── 14_Dashboard_Blueprint.pdf
+
 ├── 15_Developer_Handoff.pdf
+
 ├── 16_Data_Pipeline_Proposal.pdf
+
 ├── 17_Privacy_Governance.pdf
+
 ├── 18_Analytics_Readiness.xlsx
+
 ├── 19_Assumption_Verification_Register.xlsx
+
 ├── 20_Implementation_Backlog.xlsx
+
 └── 21_Final_Consolidated_Report.pdf
 
 ## Product Analytics, Data Readiness & Data Management Blueprint.
